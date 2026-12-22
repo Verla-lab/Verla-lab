@@ -1,27 +1,31 @@
-# Verla Lab
+# Verla Lab · Python data tools
 
-Open-source scrapers and reproducible tutorials for collecting public web data with Python.
+Compare inventory reports, track search rankings, or turn public data into a spreadsheet. Start with the included sample files. No account or API key is needed for the offline examples.
 
-Each project focuses on one website or dataset and includes runnable code, structured JSON/CSV output, fixtures, and clear usage boundaries.
+[Browse the full project directory →](https://github.com/Verla-lab/open-web-data-scrapers#readme)
 
-## What you will find here
+## What do you want to do?
 
-- Website-specific Python scrapers
-- Public product, market, app, article, and sports data examples
-- JSON and CSV export workflows
-- Browser automation and request-based implementations
-- Tests, fixtures, sample output, and maintenance notes
+| Start here | What you get |
+| --- | --- |
+| [Compare two Amazon inventory exports](https://github.com/Verla-lab/amazon-seller-sku-diff#readme) | A CSV of price, stock and promotion changes by SKU. Missing quantities stay separate from zero stock. |
+| [Track Google ranking changes](https://github.com/Verla-lab/google-search-rank-tracker-python#readme) | A report showing which pages moved and which fell outside the saved results. |
+| [Export Hacker News stories](https://github.com/Verla-lab/hacker-news-scraper-python#readme) | A spreadsheet of headlines, links, scores and timestamps. Try sample data or use the official public API. |
 
-## Project directory
+## A look at the output
 
-The growing catalog is maintained in [`open-web-data-scrapers`](https://github.com/Verla-lab/open-web-data-scrapers).
+One item in the [sample inventory report](https://github.com/Verla-lab/amazon-seller-sku-diff/blob/main/examples/report.csv) changed in three ways.
 
-## Principles
+| SKU | Field | Before | After |
+| --- | --- | ---: | ---: |
+| BLUE-01 | Price (USD) | 24.90 | 19.90 |
+| BLUE-01 | Quantity | 8 | 0 |
+| BLUE-01 | Promotion | off | on |
 
-- Public or explicitly authorized data only
-- No login, account creation, private data, or irreversible actions
-- Respect site terms, robots guidance, rate limits, and applicable law
-- Stop cleanly when access requires verification or human review
-- Every repository should remain useful without a paid service
+[Run the comparison](https://github.com/Verla-lab/amazon-seller-sku-diff#run-the-example) · [Explore other tools](https://github.com/Verla-lab/open-web-data-scrapers#readme) · [Suggest a project](https://github.com/Verla-lab/open-web-data-scrapers/blob/main/CONTRIBUTING.md)
 
-Projects are educational examples, not endorsements of or official integrations with the referenced websites.
+## Working with data
+
+Use public or explicitly authorized data. Respect site terms, robots guidance, rate limits and privacy. Stop when a service asks for login or verification. Keep private information out of examples and issue reports.
+
+These projects are independent educational examples. The websites named here do not sponsor or endorse them.
