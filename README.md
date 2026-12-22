@@ -1,8 +1,8 @@
-# Verla Lab · Python data tools
+[![Verla Lab — Python data tools](https://raw.githubusercontent.com/Verla-lab/open-web-data-scrapers/main/verla.svg)](https://verla-lab.github.io/open-web-data-scrapers/)
 
 Compare inventory reports, track search rankings, or turn public data into a spreadsheet. Start with the included sample files. No account or API key is needed for the offline examples.
 
-[Browse the full project directory →](https://github.com/Verla-lab/open-web-data-scrapers#readme)
+[Explore tools](https://verla-lab.github.io/open-web-data-scrapers/#tools)　·　[Preview sample reports](https://verla-lab.github.io/open-web-data-scrapers/#samples)　·　[GitHub directory](https://github.com/Verla-lab/open-web-data-scrapers#readme)
 
 ## What do you want to do?
 
