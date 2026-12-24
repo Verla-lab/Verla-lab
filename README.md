@@ -8,6 +8,7 @@ Compare inventory reports, track search rankings, or turn public data into a spr
 
 | Start here | What you get |
 | --- | --- |
+| [Audit TikTok Shop variants](https://github.com/Verla-lab/tiktok-shop-variant-audit#readme) | See which sizes are sold out and which have missing data. [Preview eight variants](https://github.com/Verla-lab/tiktok-shop-variant-audit/blob/main/examples/report.csv). |
 | [Check a Walmart shopping list by store](https://github.com/Verla-lab/walmart-store-stock-check#readme) | Find stores with every item and distinguish a shortage from missing stock data. [Preview four sample stores](https://github.com/Verla-lab/walmart-store-stock-check/blob/main/examples/report.csv). |
 | [Compare two Amazon inventory exports](https://github.com/Verla-lab/amazon-seller-sku-diff#readme) | A CSV of price, stock and promotion changes by SKU. Missing quantities stay separate from zero stock. |
 | [Track Google ranking changes](https://github.com/Verla-lab/google-search-rank-tracker-python#readme) | A report showing which pages moved and which fell outside the saved results. |
