@@ -8,6 +8,7 @@ Compare inventory reports, track search rankings, or turn public data into a spr
 
 | Start here | What you get |
 | --- | --- |
+| [Check a Walmart shopping list by store](https://github.com/Verla-lab/walmart-store-stock-check#readme) | Find stores with every item and distinguish a shortage from missing stock data. [Preview four sample stores](https://github.com/Verla-lab/walmart-store-stock-check/blob/main/examples/report.csv). |
 | [Compare two Amazon inventory exports](https://github.com/Verla-lab/amazon-seller-sku-diff#readme) | A CSV of price, stock and promotion changes by SKU. Missing quantities stay separate from zero stock. |
 | [Track Google ranking changes](https://github.com/Verla-lab/google-search-rank-tracker-python#readme) | A report showing which pages moved and which fell outside the saved results. |
 | [Export Hacker News stories](https://github.com/Verla-lab/hacker-news-scraper-python#readme) | A spreadsheet of headlines, links, scores and timestamps. Try sample data or use the official public API. |
